@@ -3,7 +3,7 @@ from setuptools import setup, find_packages
 setup(
     name="endo_model",
     version="0.1.0",
-    description="ELAJ: Endometriosis Latent space for Analysis and Judicious review",
+    description="ELAJ: Endometriosis Latent-space Analysis through Joint-study modelling",
     python_requires=">=3.10",
     packages=find_packages(),
     install_requires=[
